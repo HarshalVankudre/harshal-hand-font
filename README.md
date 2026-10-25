@@ -7,7 +7,7 @@
 **My personal handwriting, digitized - a warm, natural cursive font for the web and desktop**
 
 ![TTF](https://img.shields.io/badge/format-TTF-blue?style=flat-square)
-![Size](https://img.shields.io/badge/size-19KB-success?style=flat-square)
+![Size](https://img.shields.io/badge/size-75KB-success?style=flat-square)
 ![License](https://img.shields.io/badge/license-Personal-lightgrey?style=flat-square)
 ![GitHub last commit](https://img.shields.io/github/last-commit/HarshalVankudre/harshal-hand-font?style=flat-square)
 
@@ -69,14 +69,28 @@ h1, .handwriting {
 ## Character Set
 
 ```
-ABCDEFGHIJKLM
-NOPQRSTUVWXYZ
+ABCDEFGHIJKLMNOPQRSTUVWXYZ
+abcdefghijklmnopqrstuvwxyz
+0123456789  ⁰¹²³⁴⁵⁶⁷⁸⁹  ₀₁₂₃₄₅₆₇₈₉  ½ ¼ ¾ ⅓ ⅔
 
-abcdefghijklm
-nopqrstuvwxyz
-
-0123456789
+Punctuation   . , ; : ! ? ¡ ¿ ' " ‘ ’ “ ” ‚ „ … · « » ‹ ›
+Lines/dashes  - ‐ – — _ | ¦ ‾ / \ ⁄
+Brackets      ( ) [ ] { } < >
+Symbols       @ # & * % ‰ § ¶ † № © ® ™ ° µ ☺
+Currency      $ € ₹ £ ¥ ¢
+Math          + − × ÷ = ≠ ± ≈ ∼ ≤ ≥ ∞ ∝ √ ∂ ∫ ∑ ∏ ¬ ∧ ∨ ∀ ∃ ⇔ ⇐
+Sets          ∩ ∪ ∈ ∉ ⊂ ⊃ ⊆ ⊇ ∅ ∖
+Greek         Σ Δ Π Ω α ε λ µ π σ ω
+Sub/sup       ₐₑₒₓᵢⱼₖₘₙₚₛₜ ⁱⁿ ⁺⁻, combining accents/overbars (x̄, Ā, B̄)
+Bullets       • ◦ ‣ ·
+Arrows        → ← ↑ ↓ ↔ ↕ ↗ ↘ ⇒
+Checklists    ✓ ✔ ✗ ✘ ☐ ☑ ☒ ★
+Accents       à á â ã ä å ā æ ç è é ê ë ē ì í î ï ī ñ ò ó ô õ ö ø ō œ ß ù ú û ü ū ý ÿ
+              À Á Â Ã Ä Å Ā Æ Ç È É Ê Ë Ē Ì Í Î Ï Ī Ñ Ò Ó Ô Õ Ö Ø Ō Œ Ù Ú Û Ü Ū Ý Ÿ
+Box drawing   ─ │ ┌ ┐ └ ┘ ├ ┤ ┬ ┴ ┼
 ```
+
+Underline and strikethrough positions are set, so both draw correctly in Word, Google Docs and browsers.
 
 ---
 
