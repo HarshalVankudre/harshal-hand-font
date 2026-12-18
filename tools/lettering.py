@@ -70,6 +70,29 @@ def add_symbols(f):
             if tab.isUnicode():
                 tab.cmap[ord(c)] = k
 
+    # Keep the width of the original integral but remove the f-like crossbar.
+    p = TTGlyphPen(None)
+    shape_pen(
+        p,
+        [
+            (75, -184, 20),
+            (118, -284, 28),
+            (220, -311, 27),
+            (240, -113, 25),
+            (259, 75, 22),
+            (235, 305, 29),
+            (272, 501, 24),
+            (304, 673, 25),
+            (389, 689, 28),
+            (445, 589, 18),
+        ],
+    )
+    integral = p.glyph()
+    integral.recalcBounds(f["glyf"])
+    integral.coordinates.translate((f["hmtx"][cm[0x222B]][1] - integral.xMin, 0))
+    integral.recalcBounds(f["glyf"])
+    f["glyf"][cm[0x222B]] = integral
+
     # The loops, crossbars and vertical strokes are Harshal's o, minus and |.
     p = TTGlyphPen(None)
     comp(p, "o", 0.74, 1.56, 6, -6, 0.155)

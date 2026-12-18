@@ -22,7 +22,7 @@ ROOT = Path(__file__).resolve().parents[1]
 FONT = "HarshalHand-Regular.ttf"
 BASE = "8f8a717b1ea9346aedabda353608bba1becff6fb"
 DIGEST = "6a5b3b937eb7e3dd069a238a3f0a4cd9cbdd302783bb65c63f76e689c7591c61"
-VERSION = "1.300"
+VERSION = "1.301"
 
 
 def read_base(path):

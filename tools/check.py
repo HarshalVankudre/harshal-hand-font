@@ -52,8 +52,13 @@ def check(path, base):
     for i in range(1, VARS + 1):
         tag = f"ss{i:02}"
         assert shape("aa", calt=False, **{tag: True}) == ["a." + tag] * 2
-        for char in "θγΦχƶ√┌┬┐│─┼├┤└┴┘":
+        for char in "θγΦχƶ√∫┌┬┐│─┼├┤└┴┘":
             assert font["glyf"][cmap[ord(char)] + "." + tag].numberOfContours
+    for suffix in [""] + [f".ss{i:02}" for i in range(1, VARS + 1)]:
+        # A crossbar on ∫ makes it hard to distinguish from the adjacent f.
+        points = font["glyf"][cmap[ord("∫")] + suffix].coordinates
+        middle = [x for x, y in points if 130 < y < 360]
+        assert max(middle) - min(middle) < 160
     print(
         f"{path.name} passed ({len(cmap)} code points, {len(font.getGlyphOrder())} glyphs)"
     )

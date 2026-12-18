@@ -45,7 +45,7 @@ def specimen(font, path):
     svg.append(polygon(stroke(pen, 366, 24, 366, 219, 1.5, 1.35), "#896856"))
     for y in (134, 206):
         svg.append(polygon(stroke(pen, 35, y, 845, y, 1.15, 1.4), "#d9cdb9"))
-    text(41, 116, "θ  γ  χ  Φ", 56)
+    text(41, 114, "θ γ χ Φ ∫", 57)
     text(41, 191, "X̄ x̄ θ̂ p̂ ƶ 2", 46)
     text(409, 117, "hello hello hello", 45)
     for i in range(1, 15):

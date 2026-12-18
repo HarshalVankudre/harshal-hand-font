@@ -8,7 +8,7 @@
 
 ![TTF](https://img.shields.io/badge/format-TTF-blue?style=flat-square)
 ![WOFF2](https://img.shields.io/badge/format-WOFF2-blue?style=flat-square)
-![Version](https://img.shields.io/badge/version-1.300-success?style=flat-square)
+![Version](https://img.shields.io/badge/version-1.301-success?style=flat-square)
 ![License](https://img.shields.io/badge/license-Personal-lightgrey?style=flat-square)
 ![GitHub last commit](https://img.shields.io/github/last-commit/HarshalVankudre/harshal-hand-font?style=flat-square)
 
@@ -29,7 +29,7 @@
 
 ![Math symbols, repeated words and fourteen variations of a](math-and-pens.svg)
 
-Both fonts include 14 pen variations, handwritten math symbols and drawing strokes. Replace any previous installation and restart your app to see version 1.300.
+Both fonts include 14 pen variations, handwritten math symbols and drawing strokes. The new integral sign has a long, curved stroke so **∫ f(x) dx** stays easy to read. Replace any previous installation and restart your app to see version 1.301.
 
 Copy and paste **θ γ χ Φ X̄ x̄ θ̂ p̂ ƶ**. The bars and hats use standard combining marks. Apps that support contextual alternates (`calt`) vary the handwriting automatically and cross an isolated **z**. Use **ƶ** to request a crossbar anywhere.
 
